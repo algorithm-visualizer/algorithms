@@ -13,11 +13,11 @@ Tracer.delay();
 // }
 
 const maxSubarraySum = (function maxSubarray(array) {
-  let maxSoFar = 0;
-  let maxEndingHere = 0;
+  let maxSoFar = array[0];
+  let maxEndingHere = array[0];
 
   // logger {
-  logger.println('Initializing maxSoFar = 0 & maxEndingHere = 0');
+  logger.println(`Initializing maxSoFar = ${maxSoFar} & maxEndingHere = ${maxEndingHere}`);
   // }
 
   for (let i = 0; i < array.length; i++) {
